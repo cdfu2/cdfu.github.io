@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./assets/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="encabezado">
+        <nav class="navegación">
+            <a class="navegación_enlace" href="#presentación">
+                <h2>Informatorio</h2>
+                <ul class="enlaces">
+                    <li class="enlaces_item">
+                        <a class="enlaces_enlace" href="#presentación">Inicio</a>
+                    </li>
+                    <li class="enlaces_item">
+                        <a class="enlaces_enlace" href="#sobre-mi">Sobre mi</a>
+                    </li>
+                    <li class="enlaces_item">
+                        <a class="enlaces_enlace" href="#proyectos">Conocimientos mios</a>
+                    </li>
+                </ul>
+            </a>
+        </nav>
+    </header>
+    <main class="principal">
+        <section class="presentación" id="presentación">
+            <div class="presentación__contenedor_info">
+                <h1 class="presentación__título">Desarrollador en proceso</h1>
+                <p class="presentación_párrafo">Estudiante de Ingenieria en Sistemas, desarrollador en proceso. Ahora
+                    estoy aprendiendo HTML y CSS.</p>
+            </div>
+            <div class="presentación__contenedor_botones">
+                <a class="boton" href="#sobre-mi" role="button">Sobre mi</a>
+                <a class="boton boton_oscuro" href="./assets/docs/cv.pdf" role="button" target="_blank"> Descargar
+                    CV</a>
+            </div>
+        </section>
+        <article class="articulo sobre_mi" id="sobre-mi">
+            <h2 class="articulo__titulo">Sobre mi 💻</h2>
+            <div class="articulo__contenedor_descripciones">
+            </div>
+            <div class="seccion_descripcion__info scroll scroll_fino scroll_gris" aria-label="Descripción personal">
+                <h3 class="seccion_descripcion__titulo" id="mi_historia_titulo">
+                    Breve historia
+                </h3>
+                <p class="seccion_descripcion__parrafo" aria-label="Detalles de mi historia"
+                    aria-describedby="mi_historia_titulo">
+                    Nací en Resistencia, Chaco. Desde que era chico me interesaron las computadoras y su
+                    funcionamiento a nivel del software, por esa razón ahora estoy cursando la carrera
+                    Ingenieria en Sistemas en la facultad UTN FRRe.
+                <p class="seccion_descripcion__parrafo" aria-label="Detalles de mi historia"
+                    aria-describedby="mi_historia_titulo">
+                    Tambien soy un desarrollador en proceso. Ahora mismo estoy cursando la Etapa 1 del
+                    Informatorio y espero poder unirme a la Etapa 2.
+                </p>
+                <section class="seccion_descripcion">
+                    <div class="seccion_descripcion__info scroll scroll_fino scroll_gris"
+                        aria-label="descripcion personal">
+                        <h3 class="seccion_descripcion__titulo" id="mis_hobbies_titulo">
+                            Mis hobbies
+                        </h3>
+                        <p class="seccion_descripcion__parrafo" aria-label="Detalles de mis hobbies"
+                            aria-describedby="mis_hobbies_titulo">
+                            Mis principales pasatiempos son:
+
+                        </p>
+                        <p class="seccion_descripcion__parrafo" aria-label="Detalles de mis hobbies"
+                            aria-describedby="mis_hobbies_titulo">
+                            • Estudiar idiomas.
+                        </p>
+                        <p class="seccion_descripcion__parrafo" aria-label="Detalles de mis hobbies"
+                            aria-describedby="mis_hobbies_titulo">
+                            • Aprender sobre desarrollo de software y programación.
+                        </p>
+                    </div>
+                </section>
+            </div>
+        </article>
+        <article class="articulo proyectos" id="proyectos">
+            <h2 class="articulo__titulo">Lenguajes que conozco</h2>
+            <div class="contenedor_tarjetas_grid">
+                <article class="tarjeta" aria-label="presentacion de proyecto personal">
+                    <img class="tarjeta__imagen" src="./assets/images/lo que se/Python-Emblem.png" title="Python" />
+                    <div class="tarjeta__contenido">
+                        <h3 class="tarjeta__titulo" id="titulo_proyecto_1">Python</h3>
+                        <span class="tarjeta__divisor"></span>
+                        <p class="tarjeta__parrafo scroll scroll_fino" aria-label="descripcion de proyecto personal"
+                            aria-describedby="titulo_proyecto_1">
+                            Python es un lenguaje de programación de alto nivel, interpretado y de propósito general. Se
+                            caracteriza por su sintaxis
+                            simple y legible, lo que facilita su aprendizaje y uso. Es muy utilizado en desarrollo web,
+                            ciencia de datos,
+                            inteligencia artificial, automatización, y más. Además, cuenta con una gran comunidad y una
+                            amplia colección de
+                            bibliotecas que extienden su funcionalidad.
+                        </p>
+                        <a href="https://es.wikipedia.org/wiki/Python" class="boton boton_oscuro" target="_blank">Más
+                            información</a>
+                    </div>
+                </article>
+                <article class="tarjeta" aria-label="presentacion de proyecto personal">
+                    <img class="tarjeta__imagen" src="./assets/images/lo que se/html5-logo.png" title="HTML" />
+                    <div class="tarjeta__contenido">
+                        <h3 class="tarjeta__titulo" id="titulo_proyecto_2">HTML</h3>
+                        <span class="tarjeta__divisor"></span>
+                        <p class="tarjeta__parrafo scroll scroll_fino scroll_gris"
+                            aria-label="descripcion de proyecto personal" aria-describedby="titulo_proyecto_2">
+                            HTML (HyperText Markup Language) es el lenguaje estándar para crear y estructurar contenido
+                            en la web. Utiliza etiquetas
+                            para definir elementos como texto, imágenes, enlaces, formularios y otros contenidos. Es
+                            fundamental para el diseño de
+                            páginas web, ya que establece la estructura básica de cualquier sitio. Aunque HTML no es un
+                            lenguaje de programación, es
+                            la base sobre la cual se aplican otros lenguajes como CSS (para diseño) y JavaScript (para
+                            interactividad).
+                        </p>
+                        <a href="https://es.wikipedia.org/wiki/HTML" class="boton" target="_blank">Más información</a>
+                    </div>
+                </article>
+                <article class="tarjeta" aria-label="presentacion de proyecto personal">
+                    <img class="tarjeta__imagen" src="./assets/images/lo que se/css3-logo.png" title="CSS" />
+                    <div class="tarjeta__contenido">
+                        <h3 class="tarjeta__titulo" id="titulo_proyecto_3">CSS</h3>
+                        <span class="tarjeta__divisor"></span>
+                        <p class="tarjeta__parrafo scroll scroll_fino" aria-label="descripcion de proyecto personal"
+                            aria-describedby="titulo_proyecto_3">
+                            CSS (Cascading Style Sheets) es un lenguaje de hojas de estilo utilizado para definir la
+                            apariencia y el diseño de un
+                            sitio web. Se emplea para controlar aspectos visuales como colores, fuentes, márgenes,
+                            espaciados, disposición de
+                            elementos y otros estilos. CSS trabaja junto con HTML para mejorar la estética de una
+                            página, permitiendo que el
+                            contenido y el diseño estén separados y sean más fáciles de gestionar y modificar.
+                        </p>
+                        <a href="https://es.wikipedia.org/wiki/CSS" class="boton boton_oscuro" target="_blank">Más
+                            información</a>
+                    </div>
+                </article>
+        </article>
+        </div>
+    </main>
+    <footer class="pie_de_pagina" role="contentinfo"></footer>
+    <div class="pie_de_pagina__columna">
+        <h4 class="pie_de_pagina__titulo_columna">Redes</h4>
+        <ul class="enlaces enlaces_redes">
+            <li class="enlaces__item">
+                <a class="enlaces__enlace enlaces__enlace_footer" href="https://github.com/cdfu2" target="_blank"><img
+                        class="enlaces__icono" src="./assets/images/logos/Github.png" alt="logo de github"
+                        title="github" style="height: 200px; width: 200px" /></a>
+            </li>
+            <div class="pie_de_pagina__copyright">
+                <p>©️Copyright 2025</p>
+            </div>
+            </footer>
+</body>
+
+</html>
